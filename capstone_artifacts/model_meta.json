@@ -1,0 +1,177 @@
+{
+  "best_model": "Random Forest",
+  "threshold": 0.62,
+  "features": [
+    "Age",
+    "Income",
+    "AdSpend",
+    "ClickThroughRate",
+    "WebsiteVisits",
+    "PagesPerVisit",
+    "TimeOnSite",
+    "SocialShares",
+    "EmailOpens",
+    "EmailClicks",
+    "PreviousPurchases",
+    "LoyaltyPoints",
+    "Gender",
+    "CampaignChannel",
+    "CampaignType"
+  ],
+  "numeric": [
+    "Age",
+    "Income",
+    "AdSpend",
+    "ClickThroughRate",
+    "WebsiteVisits",
+    "PagesPerVisit",
+    "TimeOnSite",
+    "SocialShares",
+    "EmailOpens",
+    "EmailClicks",
+    "PreviousPurchases",
+    "LoyaltyPoints"
+  ],
+  "categorical": [
+    "Gender",
+    "CampaignChannel",
+    "CampaignType"
+  ],
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "CampaignChannel": [
+      "Email",
+      "PPC",
+      "Referral",
+      "SEO",
+      "Social Media"
+    ],
+    "CampaignType": [
+      "Awareness",
+      "Consideration",
+      "Conversion",
+      "Retention"
+    ]
+  },
+  "num_stats": {
+    "Age": {
+      "min": 18.0,
+      "max": 69.0,
+      "median": 43.0
+    },
+    "Income": {
+      "min": 20014.0,
+      "max": 149986.0,
+      "median": 84926.5
+    },
+    "AdSpend": {
+      "min": 100.0548131,
+      "max": 9997.914781,
+      "median": 5013.440043500001
+    },
+    "ClickThroughRate": {
+      "min": 0.010004854,
+      "max": 0.299968264,
+      "median": 0.1545054885
+    },
+    "WebsiteVisits": {
+      "min": 0.0,
+      "max": 49.0,
+      "median": 25.0
+    },
+    "PagesPerVisit": {
+      "min": 1.000427851,
+      "max": 9.999055371,
+      "median": 5.534256644999999
+    },
+    "TimeOnSite": {
+      "min": 0.501669084,
+      "max": 14.99531141,
+      "median": 7.682956376
+    },
+    "SocialShares": {
+      "min": 0.0,
+      "max": 99.0,
+      "median": 50.0
+    },
+    "EmailOpens": {
+      "min": 0.0,
+      "max": 19.0,
+      "median": 9.0
+    },
+    "EmailClicks": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 4.0
+    },
+    "PreviousPurchases": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 4.0
+    },
+    "LoyaltyPoints": {
+      "min": 0.0,
+      "max": 4999.0,
+      "median": 2497.0
+    }
+  },
+  "base_rate": 0.8765,
+  "n_rows": 8000,
+  "cv_results": [
+    {
+      "Model": "Random Forest",
+      "CV ROC-AUC": 0.8187
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV ROC-AUC": 0.8072
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV ROC-AUC": 0.7856
+    },
+    {
+      "Model": "Decision Tree",
+      "CV ROC-AUC": 0.725
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.899375,
+    "precision": 0.9288182446440912,
+    "recall": 0.9586305278174037,
+    "f1": 0.9434889434889435,
+    "macro_f1": 0.7423997423997424,
+    "roc_auc": 0.7964848196659895,
+    "recall_non_converters": 0.4797979797979798,
+    "confusion_matrix": [
+      [
+        95,
+        103
+      ],
+      [
+        58,
+        1344
+      ]
+    ]
+  },
+  "importances": {
+    "PreviousPurchases": 0.03619,
+    "EmailClicks": 0.03481,
+    "AdSpend": 0.03414,
+    "TimeOnSite": 0.03361,
+    "PagesPerVisit": 0.02574,
+    "EmailOpens": 0.02519,
+    "ClickThroughRate": 0.02043,
+    "WebsiteVisits": 0.01963,
+    "LoyaltyPoints": 0.01766,
+    "CampaignType": 0.01503,
+    "Age": 0.00296,
+    "Income": 0.00035,
+    "CampaignChannel": -0.00101,
+    "Gender": -0.00137,
+    "SocialShares": -0.00392
+  }
+}
